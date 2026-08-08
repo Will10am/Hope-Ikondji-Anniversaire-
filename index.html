@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+<title>Joyeux Anniversaire Hope 🎂</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Dancing+Script:wght@600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:
+        radial-gradient(circle at 10% 10%,#ffd9e7 0%,transparent 35%),
+        radial-gradient(circle at 90% 15%,#e5d8ff 0%,transparent 35%),
+        radial-gradient(circle at 50% 100%,#ffe4cf 0%,transparent 40%),
+        linear-gradient(135deg,#fffefa,#fff0f6,#f5efff);
+    color:#654f5b;
+}
+
+/* PARTICULES */
+
+#particles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1;
+}
+
+.particle{
+    position:absolute;
+    opacity:.5;
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(110vh) rotate(0);
+        opacity:0;
+    }
+    15%{opacity:.6;}
+    85%{opacity:.6;}
+    100%{
+        transform:translateY(-15vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ÉCRANS */
+
+.screen{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+
+    display:none;
+
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px 22px;
+
+    z-index:5;
+}
+
+.screen.active{
+    display:flex;
+}
+
+/* ACCUEIL */
+
+.flower{
+    font-size:clamp(80px,25vw,140px);
+    margin-bottom:25px;
+    animation:flowerFloat 3s ease-in-out infinite;
+}
+
+@keyframes flowerFloat{
+    0%,100%{
+        transform:translateY(0) rotate(-3deg);
+    }
+    50%{
+        transform:translateY(-15px) rotate(3deg);
+    }
+}
+
+.welcome-small{
+    font-size:clamp(22px,6vw,32px);
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:#b97894;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.welcome-title{
+    font-family:'Caveat',cursive;
+    font-size:clamp(130px,38vw,210px);
+    line-height:.75;
+    color:#d66f91;
+}
+
+.welcome-text{
+    width:min(94vw,700px);
+    margin:45px auto 50px;
+    font-size:clamp(28px,7vw,38px);
+    line-height:1.55;
+    color:#765f6b;
+}
+
+/* BOUTONS */
+
+.primary-btn{
+    border:none;
+    min-height:90px;
+
+    padding:24px 45px;
+
+    max-width:96vw;
+
+    border-radius:70px;
+
+    background:linear-gradient(
+        135deg,
+        #ed96b2,
+        #c99ee5
+    );
+
+    color:white;
+
+    font-family:'Montserrat',sans-serif;
+
+    font-size:clamp(25px,7vw,34px);
+
+    font-weight:700;
+
+    box-shadow:
+        0 18px 40px
+        rgba(201,132,166,.32);
+
+    cursor:pointer;
+
+    position:relative;
+    z-index:20;
+
+    -webkit-appearance:none;
+    appearance:none;
+}
+
+.primary-btn:active{
+    transform:scale(.94);
+}
+
+/* TITRES */
+
+.eyebrow{
+    font-size:clamp(20px,5.5vw,29px);
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:#bd829b;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-family:'Caveat',cursive;
+    font-size:clamp(90px,27vw,145px);
+    line-height:.8;
+    color:#d66f91;
+}
+
+.section-text{
+    width:min(94vw,650px);
+    margin-top:25px;
+    font-size:clamp(26px,7vw,36px);
+    line-height:1.5;
+    color:#765f6b;
+}
+
+/* BOUGIE */
+
+.candle-area{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:clamp(55px,10vh,90px);
+}
+
+.candle-glow{
+    position:absolute;
+
+    width:clamp(220px,55vw,330px);
+    height:clamp(220px,55vw,330px);
+
+    border-radius:50%;
+
+    background:rgba(255,190,90,.3);
+
+    filter:blur(40px);
+
+    animation:glow 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        transform:scale(.85);
+        opacity:.4;
+    }
+    to{
+        transform:scale(1.1);
+        opacity:.8;
+    }
+}
+
+.candle{
+    position:relative;
+
+    width:clamp(95px,25vw,130px);
+    height:clamp(230px,40vh,330px);
+
+    border-radius:22px 22px 15px 15px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #efa7bd,
+            #fff7fa,
+            #e99bb5
+        );
+
+    box-shadow:
+        inset -15px 0 20px
+        rgba(190,100,130,.15),
+        0 25px 50px
+        rgba(170,110,130,.22);
+
+    z-index:2;
+}
+
+.wick{
+    position:absolute;
+    width:8px;
+    height:30px;
+
+    background:#5e4a45;
+
+    left:50%;
+    top:-27px;
+
+    transform:translateX(-50%);
+
+    border-radius:6px;
+}
+
+.flame{
+    position:absolute;
+
+    width:clamp(55px,15vw,75px);
+    height:clamp(85px,22vw,110px);
+
+    left:50%;
+    top:clamp(-110px,-25vw,-85px);
+
+    transform:translateX(-50%);
+
+    background:
+        linear-gradient(
+            to bottom,
+            #fff9aa,
+            #ffd05a,
+            #f28a5c
+        );
+
+    border-radius:55% 45% 50% 50%;
+
+    box-shadow:
+        0 0 40px #ffd36b,
+        0 0 90px rgba(255,176,76,.6);
+
+    animation:flicker .18s infinite alternate;
+}
+
+@keyframes flicker{
+    from{
+        transform:
+            translateX(-50%)
+            scale(1)
+            rotate(-2deg);
+    }
+    to{
+        transform:
+            translateX(-50%)
+            scale(1.1)
+            rotate(2deg);
+    }
+}
+
+.blow-button{
+    margin-top:clamp(50px,8vh,75px);
+}
+
+/* CONFETTIS */
+
+#confetti{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:100;
+}
+
+.confetti-piece{
+    position:absolute;
+    animation:confettiFall 3s ease-out forwards;
+}
+
+@keyframes confettiFall{
+    0%{
+        transform:translateY(-50px) rotate(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* ENVELOPPE */
+
+.envelope{
+    position:relative;
+
+    width:min(96vw,700px);
+
+    height:clamp(320px,75vw,450px);
+
+    margin-top:clamp(35px,7vh,65px);
+
+    cursor:pointer;
+
+    filter:
+        drop-shadow(
+            0 25px 40px
+            rgba(170,110,140,.2)
+        );
+
+    z-index:10;
+}
+
+.envelope-body{
+    position:absolute;
+    inset:0;
+
+    background:#f3a6bd;
+
+    border-radius:
+        12px 12px 28px 28px;
+
+    overflow:hidden;
+}
+
+.envelope-body::after{
+    content:"";
+
+    position:absolute;
+    left:0;
+    bottom:0;
+
+    width:0;
+    height:0;
+
+    border-left:48vw solid transparent;
+    border-right:48vw solid transparent;
+    border-top:210px solid #f8c3d2;
+}
+
+.flap{
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:0;
+    height:0;
+
+    border-left:48vw solid transparent;
+    border-right:48vw solid transparent;
+
+    border-top:
+        clamp(170px,42vw,230px)
+        solid #e38aa5;
+
+    transform-origin:top;
+
+    transition:transform .9s ease;
+
+    z-index:5;
+}
+
+.envelope.open .flap{
+    transform:rotateX(180deg);
+    z-index:1;
+}
+
+.seal{
+    position:absolute;
+
+    left:50%;
+    top:45%;
+
+    transform:translate(-50%,-50%);
+
+    width:clamp(80px,21vw,105px);
+    height:clamp(80px,21vw,105px);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d887a2,
+            #bc7190
+        );
+
+    color:white;
+
+    font-size:clamp(35px,9vw,48px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(130,70,100,.25);
+
+    z-index:7;
+
+    transition:.4s;
+}
+
+.envelope.open .seal{
+    opacity:0;
+    transform:
+        translate(-50%,-50%)
+        scale(.5);
+}
+
+/* LETTRE */
+
+.letter{
+    position:absolute;
+
+    left:2%;
+    right:2%;
+
+    top:15px;
+
+    padding:clamp(30px,7vw,50px);
+
+    min-height:clamp(300px,70vw,420px);
+
+    border-radius:28px;
+
+    background:#fffdf9;
+
+    box-shadow:
+        0 18px 40px
+        rgba(120,80,90,.2);
+
+    z-index:3;
+
+    text-align:left;
+
+    transition:1s ease;
+}
+
+.envelope.open .letter{
+    transform:
+        translateY(
+            clamp(
+                -330px,
+                -48vh,
+                -230px
+            )
+        )
+        scale(1.04);
+
+    z-index:8;
+}
+
+.letter-title{
+    font-family:'Caveat',cursive;
+
+    color:#d96f91;
+
+    font-size:
+        clamp(
+            48px,
+            13vw,
+            68px
+        );
+
+    line-height:1;
+
+    margin-bottom:25px;
+}
+
+.letter-text{
+    font-family:'Dancing Script',cursive;
+
+    color:#675460;
+
+    font-size:
+        clamp(
+            31px,
+            8vw,
+            42px
+        );
+
+    line-height:1.55;
+
+    font-weight:600;
+}
+
+/* FIN */
+
+.heart{
+    font-size:clamp(70px,20vw,110px);
+
+    margin-bottom:30px;
+
+    animation:heartbeat 1.4s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.18);
+    }
+}
+
+.final-title{
+    font-family:'Caveat',cursive;
+
+    font-size:
+        clamp(
+            85px,
+            27vw,
+            150px
+        );
+
+    line-height:.85;
+
+    color:#d66f91;
+
+    max-width:98vw;
+}
+
+.final-text{
+    width:min(94vw,700px);
+
+    margin-top:40px;
+
+    color:#765f6b;
+
+    font-size:
+        clamp(
+            27px,
+            7vw,
+            38px
+        );
+
+    line-height:1.65;
+}
+
+/* PETITS ÉCRANS */
+
+@media(max-height:700px){
+
+    .screen{
+        padding-top:15px;
+        padding-bottom:15px;
+    }
+
+    .flower{
+        font-size:75px;
+        margin-bottom:8px;
+    }
+
+    .welcome-text{
+        margin:20px auto 25px;
+    }
+
+    .candle-area{
+        margin-top:25px;
+    }
+
+    .candle{
+        height:190px;
+    }
+
+    .blow-button{
+        margin-top:25px;
+    }
+
+    .envelope{
+        height:280px;
+    }
+
+    .letter{
+        min-height:260px;
+        padding:25px;
+    }
+
+    .letter-text{
+        font-size:27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+<div id="confetti"></div>
+
+<div class="app">
+
+<!-- ÉTAPE 1 -->
+
+<section class="screen active" id="screen1">
+
+    <div class="flower">🌸</div>
+
+    <div class="welcome-small">
+        Une petite surprise pour toi
+    </div>
+
+    <h1 class="welcome-title">
+        Hope
+    </h1>
+
+    <p class="welcome-text">
+        J'ai préparé quelque chose
+        spécialement pour ton anniversaire.
+        <br><br>
+        Prends quelques secondes…
+        et laisse-toi surprendre. ✨
+    </p>
+
+    <button
+        type="button"
+        class="primary-btn"
+        id="startButton">
+
+        Ouvrir la surprise 💕
+
+    </button>
+
+</section>
+
+
+<!-- ÉTAPE 2 -->
+
+<section class="screen" id="screen2">
+
+    <div class="eyebrow">
+        Un moment rien qu'à toi
+    </div>
+
+    <h2 class="section-title">
+        Fais un vœu… ✨
+    </h2>
+
+    <p class="section-text">
+        Puis souffle ta bougie.
+    </p>
+
+    <div class="candle-area">
+
+        <div class="candle-glow"></div>
+
+        <div class="candle">
+
+            <div class="wick"></div>
+
+            <div
+                class="flame"
+                id="flame">
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            class="primary-btn blow-button"
+            id="blowButton">
+
+            Souffler la bougie 🌬️
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ÉTAPE 3 -->
+
+<section class="screen" id="screen3">
+
+    <div class="eyebrow">
+        Une petite lettre
+    </div>
+
+    <h2 class="section-title">
+        Pour toi 💌
+    </h2>
+
+    <p class="section-text">
+        Clique sur l'enveloppe
+        pour découvrir ce qu'elle contient.
+    </p>
+
+    <div
+        class="envelope"
+        id="envelope">
+
+        <div class="envelope-body"></div>
+
+        <div class="letter">
+
+            <div class="letter-title">
+                Ma chère grande sœur,
+            </div>
+
+            <div
+                class="letter-text"
+                id="letterText">
+            </div>
+
+        </div>
+
+        <div class="flap"></div>
+
+        <div class="seal">
+            ❤️
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ÉTAPE 4 -->
+
+<section class="screen" id="screen4">
+
+    <div class="heart">
+        💗
+    </div>
+
+    <h1 class="final-title">
+        Joyeux anniversaire Hope ! 🎂
+    </h1>
+
+    <p class="final-text">
+
+        Que cette nouvelle année de ta vie
+        soit remplie de bonheur, de réussite,
+        de beaux souvenirs et de nombreuses
+        raisons de sourire.
+
+        <br><br>
+
+        Profite pleinement de ta journée spéciale. ❤️
+
+    </p>
+
+</section>
+
+</div>
+
+
+<audio
+    id="birthdayMusic"
+    src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73229.mp3?filename=happy-birthday-piano-10708.mp3"
+    preload="auto">
+</audio>
+
+
+<script>
+
+/* =========================
+   PARTICULES
+========================= */
+
+const symbols=[
+    "🌸",
+    "🌷",
+    "✨",
+    "♡",
+    "✦",
+    "🌼",
+    "💕"
+];
+
+const particles=
+    document.getElementById("particles");
+
+for(let i=0;i<25;i++){
+
+    const p=
+        document.createElement("div");
+
+    p.className="particle";
+
+    p.textContent=
+        symbols[
+            Math.floor(
+                Math.random()*symbols.length
+            )
+        ];
+
+    p.style.left=
+        Math.random()*100+"%";
+
+    p.style.fontSize=
+        (18+Math.random()*20)+"px";
+
+    p.style.animationDuration=
+        (8+Math.random()*8)+"s";
+
+    p.style.animationDelay=
+        (Math.random()*10)+"s";
+
+    particles.appendChild(p);
+}
+
+
+/* =========================
+   NAVIGATION CORRIGÉE
+========================= */
+
+let currentScreen=1;
+
+function goTo(number){
+
+    const current=
+        document.getElementById(
+            "screen"+currentScreen
+        );
+
+    const next=
+        document.getElementById(
+            "screen"+number
+        );
+
+    if(!current || !next){
+        return;
+    }
+
+    current.classList.remove("active");
+
+    next.classList.add("active");
+
+    currentScreen=number;
+
+    window.scrollTo(0,0);
+}
+
+
+/* =========================
+   BOUTON OUVRIR
+========================= */
+
+document
+    .getElementById("startButton")
+    .addEventListener(
+        "click",
+        function(){
+
+            goTo(2);
+
+        }
+    );
+
+
+/* =========================
+   BOUGIE
+========================= */
+
+let candleBlown=false;
+
+document
+    .getElementById("blowButton")
+    .addEventListener(
+        "click",
+        function(){
+
+            blowCandle();
+
+        }
+    );
+
+
+function blowCandle(){
+
+    if(candleBlown){
+        return;
+    }
+
+    candleBlown=true;
+
+    const flame=
+        document.getElementById("flame");
+
+    flame.animate(
+
+        [
+            {
+                transform:
+                    "translateX(-50%) scale(1)",
+                opacity:1
+            },
+
+            {
+                transform:
+                    "translateX(-50%) scale(.7) rotate(10deg)",
+                opacity:.7
+            },
+
+            {
+                transform:
+                    "translateX(-50%) scale(0)",
+                opacity:0
+            }
+
+        ],
+
+        {
+            duration:700,
+            easing:"ease-out",
+            fill:"forwards"
+        }
+
+    );
+
+
+    /* MUSIQUE */
+
+    const music=
+        document.getElementById(
+            "birthdayMusic"
+        );
+
+    music.volume=.65;
+
+    music.play().catch(function(){
+        console.log(
+            "Le navigateur a bloqué la lecture automatique."
+        );
+    });
+
+
+    /* CONFETTIS */
+
+    launchConfetti();
+
+
+    /* ENVELOPPE */
+
+    setTimeout(
+        function(){
+
+            goTo(3);
+
+        },
+        900
+    );
+}
+
+
+/* =========================
+   CONFETTIS
+========================= */
+
+function launchConfetti(){
+
+    const container=
+        document.getElementById(
+            "confetti"
+        );
+
+    const items=[
+        "🌸",
+        "💕",
+        "✨",
+        "🎀",
+        "🌷",
+        "💗",
+        "⭐"
+    ];
+
+    for(let i=0;i<100;i++){
+
+        const piece=
+            document.createElement("div");
+
+        piece.className=
+            "confetti-piece";
+
+        piece.textContent=
+            items[
+                Math.floor(
+                    Math.random()*items.length
+                )
+            ];
+
+        piece.style.left=
+            Math.random()*100+"vw";
+
+        piece.style.top=
+            (-Math.random()*20)+"vh";
+
+        piece.style.fontSize=
+            (18+Math.random()*22)+"px";
+
+        piece.style.animationDelay=
+            (Math.random()*.7)+"s";
+
+        container.appendChild(piece);
+
+        setTimeout(
+            function(){
+                piece.remove();
+            },
+            3500
+        );
+    }
+}
+
+
+/* =========================
+   ENVELOPPE
+========================= */
+
+let envelopeOpened=false;
+
+const fullMessage=
+`Joyeux anniversaire ! 🎉
+
+Je voulais te préparer un cadeau unique qui te soit entièrement dédié.
+
+Merci d'être toujours là pour me guider, me conseiller et partager de super moments.
+
+Que cette nouvelle année soit remplie de bonheur, de réussite et de rires.
+
+Profite à fond de ta journée spéciale ! ❤️`;
+
+
+document
+    .getElementById("envelope")
+    .addEventListener(
+        "click",
+        function(){
+
+            openEnvelope();
+
+        }
+    );
+
+
+function openEnvelope(){
+
+    if(envelopeOpened){
+        return;
+    }
+
+    envelopeOpened=true;
+
+    const envelope=
+        document.getElementById(
+            "envelope"
+        );
+
+    envelope.classList.add("open");
+
+    setTimeout(
+        function(){
+
+            typeMessage();
+
+        },
+        900
+    );
+}
+
+
+/* =========================
+   MACHINE À ÉCRIRE
+========================= */
+
+function typeMessage(){
+
+    const container=
+        document.getElementById(
+            "letterText"
+        );
+
+    let index=0;
+
+    container.innerHTML="";
+
+
+    function write(){
+
+        if(index>=fullMessage.length){
+
+            return;
+        }
+
+        const char=
+            fullMessage.charAt(index);
+
+        if(char==="\n"){
+
+            container.innerHTML+=
+                "<br>";
+
+        }else{
+
+            container.innerHTML+=
+                char;
+
+        }
+
+        index++;
+
+        setTimeout(
+            write,
+            32
+        );
+    }
+
+    write();
+}
+
+</script>
+
+</body>
+  </html>
